@@ -1,0 +1,29 @@
+# NikWhitelist v4.0 - Configuration
+# Premium Auto-Login System
+
+# Enable debug logging for troubleshooting
+debug: false
+
+# Messages (use & for color codes)
+messages:
+  # Shown to premium players when auto-logged in
+  premium-login: "&a» &fYou have been automatically logged in as a premium player!"
+  
+  # Kick message for non-whitelisted cracked players
+  not-whitelisted: "&cYou are not whitelisted on this server!\n&eContact an admin to get whitelisted."
+  
+  # Kick message for non-whitelisted bedrock players
+  bedrock-not-whitelisted: "&cYou are not whitelisted on this server!"
+
+# Premium detection settings
+premium:
+  # Cache duration in hours (reduces Mojang API calls)
+  cache-hours: 24
+  
+  # Timeout for Mojang API requests in milliseconds
+  api-timeout: 5000
+
+# Bedrock player settings (requires Floodgate)
+bedrock:
+  # Prefix used by Floodgate for bedrock players (default is ".")
+  prefix: "."

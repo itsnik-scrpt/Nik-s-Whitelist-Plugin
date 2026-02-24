@@ -1,0 +1,12 @@
+me\nwl\whitelist\premium\MojangAPI.class
+me\nwl\whitelist\premium\PremiumCache$CachedPlayer.class
+me\nwl\whitelist\NWLWhitelist.class
+me\nwl\whitelist\auth\AuthMeHook.class
+me\nwl\whitelist\listener\ConnectionListener$PremiumCheckResult.class
+me\nwl\whitelist\premium\PremiumCache.class
+me\nwl\whitelist\protocol\PacketAuthListener.class
+me\nwl\whitelist\premium\MojangAPI$PremiumPlayer.class
+me\nwl\whitelist\protocol\EncryptionData.class
+me\nwl\whitelist\protocol\EncryptionUtil.class
+me\nwl\whitelist\listener\ConnectionListener.class
+me\nwl\whitelist\premium\PremiumManager.class
