@@ -8,6 +8,8 @@
     <img src="https://img.shields.io/badge/AuthMe-Compatible-blue?style=for-the-badge" alt="AuthMe" />
     <img src="https://img.shields.io/badge/Floodgate-Compatible-success?style=for-the-badge" alt="Floodgate" />
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
+    <a href="https://github.com/itsnik-scrpt/Nik-s-Whitelist-Plugin/stargazers"><img src="https://img.shields.io/github/stars/itsnik-scrpt/Nik-s-Whitelist-Plugin?style=for-the-badge&logo=github&color=ffb703" alt="Stars" /></a>
+    <img src="https://img.shields.io/github/last-commit/itsnik-scrpt/Nik-s-Whitelist-Plugin?style=for-the-badge&color=7048e8" alt="Last commit" />
   </p>
   <p><em>A focused authentication and whitelist solution for Paper servers.</em></p>
 </div>
